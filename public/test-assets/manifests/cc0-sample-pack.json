@@ -1,0 +1,155 @@
+[
+    {
+        "id":  "gingham_check",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/gingham_check",
+        "pattern":  "/test-assets/patterns/gingham-check.jpg",
+        "layer":  "/test-assets/layers/gingham-check-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gingham_check/gingham_check_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/gingham_check/gingham_check_disp_1k.png"
+    },
+    {
+        "id":  "plywood",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/plywood",
+        "pattern":  "/test-assets/patterns/plywood.jpg",
+        "layer":  "/test-assets/layers/plywood-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/plywood/plywood_disp_1k.png"
+    },
+    {
+        "id":  "patterned_concrete_pavers",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/patterned_concrete_pavers",
+        "pattern":  "/test-assets/patterns/patterned-concrete-pavers.jpg",
+        "layer":  "/test-assets/layers/patterned-concrete-pavers-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_concrete_pavers/patterned_concrete_pavers_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/patterned_concrete_pavers/patterned_concrete_pavers_disp_1k.png"
+    },
+    {
+        "id":  "hexagonal_concrete_paving",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/hexagonal_concrete_paving",
+        "pattern":  "/test-assets/patterns/hexagonal-concrete-paving.jpg",
+        "layer":  "/test-assets/layers/hexagonal-concrete-paving-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hexagonal_concrete_paving/hexagonal_concrete_paving_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/hexagonal_concrete_paving/hexagonal_concrete_paving_disp_1k.png"
+    },
+    {
+        "id":  "herringbone_brick",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/herringbone_brick",
+        "pattern":  "/test-assets/patterns/herringbone-brick.jpg",
+        "layer":  "/test-assets/layers/herringbone-brick-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_brick/herringbone_brick_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/herringbone_brick/herringbone_brick_disp_1k.png"
+    },
+    {
+        "id":  "floor_tiles_06",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/floor_tiles_06",
+        "pattern":  "/test-assets/patterns/floor-tiles-06.jpg",
+        "layer":  "/test-assets/layers/floor-tiles-06-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_06/floor_tiles_06_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/floor_tiles_06/floor_tiles_06_disp_1k.png"
+    },
+    {
+        "id":  "metal_plate",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/metal_plate",
+        "pattern":  "/test-assets/patterns/metal-plate.jpg",
+        "layer":  "/test-assets/layers/metal-plate-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/metal_plate/metal_plate_disp_1k.png"
+    },
+    {
+        "id":  "square_concrete_pavers",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/square_concrete_pavers",
+        "pattern":  "/test-assets/patterns/square-concrete-pavers.jpg",
+        "layer":  "/test-assets/layers/square-concrete-pavers-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/square_concrete_pavers/square_concrete_pavers_disp_1k.png"
+    },
+    {
+        "id":  "rubber_tiles",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/rubber_tiles",
+        "pattern":  "/test-assets/patterns/rubber-tiles.jpg",
+        "layer":  "/test-assets/layers/rubber-tiles-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubber_tiles/rubber_tiles_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rubber_tiles/rubber_tiles_disp_1k.png"
+    },
+    {
+        "id":  "tatami_mat",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/tatami_mat",
+        "pattern":  "/test-assets/patterns/tatami-mat.jpg",
+        "layer":  "/test-assets/layers/tatami-mat-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tatami_mat/tatami_mat_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/tatami_mat/tatami_mat_disp_1k.png"
+    },
+    {
+        "id":  "patterned_cobblestone",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/patterned_cobblestone",
+        "pattern":  "/test-assets/patterns/patterned-cobblestone.jpg",
+        "layer":  "/test-assets/layers/patterned-cobblestone-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_cobblestone/patterned_cobblestone_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/patterned_cobblestone/patterned_cobblestone_disp_1k.png"
+    },
+    {
+        "id":  "granite_tile",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/granite_tile",
+        "pattern":  "/test-assets/patterns/granite-tile.jpg",
+        "layer":  "/test-assets/layers/granite-tile-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/granite_tile/granite_tile_disp_1k.png"
+    },
+    {
+        "id":  "stone_tiles",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/stone_tiles",
+        "pattern":  "/test-assets/patterns/stone-tiles.jpg",
+        "layer":  "/test-assets/layers/stone-tiles-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles/stone_tiles_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/stone_tiles/stone_tiles_disp_1k.png"
+    },
+    {
+        "id":  "square_tiles",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/square_tiles",
+        "pattern":  "/test-assets/patterns/square-tiles.jpg",
+        "layer":  "/test-assets/layers/square-tiles-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_tiles/square_tiles_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/square_tiles/square_tiles_disp_1k.png"
+    },
+    {
+        "id":  "concrete_tiles",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/concrete_tiles",
+        "pattern":  "/test-assets/patterns/concrete-tiles.jpg",
+        "layer":  "/test-assets/layers/concrete-tiles-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles/concrete_tiles_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_tiles/concrete_tiles_disp_1k.png"
+    },
+    {
+        "id":  "interlocking_concrete_pavers",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/interlocking_concrete_pavers",
+        "pattern":  "/test-assets/patterns/interlocking-concrete-pavers.jpg",
+        "layer":  "/test-assets/layers/interlocking-concrete-pavers-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interlocking_concrete_pavers/interlocking_concrete_pavers_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/interlocking_concrete_pavers/interlocking_concrete_pavers_disp_1k.png"
+    },
+    {
+        "id":  "old_linoleum_flooring_01",
+        "license":  "CC0",
+        "source":  "https://polyhaven.com/a/old_linoleum_flooring_01",
+        "pattern":  "/test-assets/patterns/old-linoleum-flooring-01.jpg",
+        "layer":  "/test-assets/layers/old-linoleum-flooring-01-depth.png",
+        "patternUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.jpg",
+        "layerUrl":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/old_linoleum_flooring_01/old_linoleum_flooring_01_disp_1k.png"
+    }
+]

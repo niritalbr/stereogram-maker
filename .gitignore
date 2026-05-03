@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+.tools/node.zip
+.tools/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts

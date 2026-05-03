@@ -1,0 +1,52 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "dev stereogram studio",
+			"type": "shell",
+			"command": "$env:Path = \"$(Resolve-Path .\\\\.tools\\\\node-v22.15.0-win-x64);$env:Path\"; & .\\\\.tools\\\\node-v22.15.0-win-x64\\\\npm.cmd run dev",
+			"isBackground": true,
+			"problemMatcher": {
+				"pattern": {
+					"regexp": "^$"
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "VITE v",
+					"endsPattern": "Local:"
+				}
+			},
+			"group": "none",
+			"presentation": {
+				"panel": "dedicated",
+				"reveal": "always"
+			}
+		},
+		{
+			"label": "build stereogram studio",
+			"type": "shell",
+			"command": ".\\.tools\\node-v22.15.0-win-x64\\npm.cmd",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build stereogram studio local",
+			"type": "shell",
+			"command": "$env:Path = \"$(Resolve-Path .\\\\.tools\\\\node-v22.15.0-win-x64);$env:Path\"; & .\\\\.tools\\\\node-v22.15.0-win-x64\\\\npm.cmd run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "noop",
+			"type": "shell",
+			"command": "echo done",
+			"isBackground": false
+		}
+	]
+}
